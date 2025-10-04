@@ -1,0 +1,68 @@
+*{
+   margin: 0;
+   padding: 0;
+}
+html,body{
+   width: 100%;
+   overflow-x: hidden;
+}
+:root{
+   --prime1:#ea153f;
+   --second:#eef1f7;
+   --color3:white;
+   --color4:black;
+   --color5:#F2F2F2;
+}
+.head-nav{
+color: var(--prime1);
+}
+.bi-list {
+   font-size:20px;
+ 
+
+
+}
+/* ********************************** */
+
+.bg-main{
+   background-image:url(../image/background/type-luxurious-summer-villa-hotel-amara-dolce-vita-luxury-hotel-beautiful-architecture-tekirova-kemer-turkey.jpg);
+   width: 100%;
+   height: 500px;
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+
+  backdrop-filter: blur(1000);
+filter: drop-shadow(200px);
+
+}
+.bg-text{
+   color: var(--prime1);
+   padding-top: 70px;
+   text-align: center;
+  
+   text-shadow: -1px 1px 0 white,
+   1px 1px 0 wheat,
+   1px -1px 0 white,
+   -1px -1px 0 #f7f6f6fd;
+   
+
+}
+.btn-main1{
+   background-color:var(--prime1);
+   color: white;
+ 
+}
+
+.btn-main2{
+   background-color:white;
+   color: rgb(169, 154, 154);
+}
+/*  */
+
+.sec1-parent{
+   width: 80%;
+   margin: 0 auto;
+}
+
+     

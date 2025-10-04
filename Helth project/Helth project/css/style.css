@@ -1,0 +1,696 @@
+@charset "utf-8";
+
+*{
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    box-sizing: border-box;
+    text-decoration: none;
+    color: black;
+}
+
+li{
+    list-style: none;
+}
+
+a{
+    direction: none;
+}
+
+img{
+    width: 100%;
+    height: 100%;
+}
+
+.top-nav {
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 10px;
+    position: sticky;
+    top: 0;
+    background-color: white;
+}
+.top-nav h1{
+    font-size: 30px;
+}
+.top-nav1 ul{
+    display: none;
+}
+
+.sub-nav ul{
+    display: none;
+}
+.button-nav{
+    background-color: #32C69A;
+    display:none;
+    justify-content: space-between;
+}
+.content{
+    width: 100%;
+    height: 300px;
+    background-image: url(../image/background/index_hero.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+   
+
+}
+.content div{
+    padding: 20px;
+    width: 250px;
+}
+
+.content a{
+    background-color: #32C69A ;
+    padding: 5px 10px 10px 5px;
+}
+.content h1{
+    font-size: 24px;
+    color: white;
+    
+}
+.content p{
+    padding-bottom: 10px;
+    color: white;
+}
+
+/*---------------------------------------facility--------------------*/
+
+.faciity{
+    margin: 20px 10px;
+}
+
+.box1{
+    margin: 20px;
+}
+
+.box1 figure{
+    padding-bottom: 20px;
+}
+.post{
+    background-color: #E5ECF1;
+    justify-content: center;
+}
+
+.post div{
+    width: 200px;
+    padding-bottom: 20px;
+    font-size: 12px
+}
+.post .a1{
+    background-color: #32C69A;
+    text-align: center;
+}
+
+.box1 a{
+    padding: 10px;
+    text-align: center;
+    /* background-color: #32C69A; */
+}
+.box1 p{
+    padding-bottom: 10px;
+}
+.box1 h2{
+    font-size: 20px;
+    padding-bottom: 20px;
+}
+/*------------------------------------------------------*/
+
+.Appointment{
+    height: 200px;
+    background-image: url(../image/background/cta_1.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    text-align: center ;
+    padding-top: 50px;
+}
+.Appointment A{
+    padding: 2pxPX;
+    background-color: #32C69A;
+}
+/*----------------------------------------------------------*/
+
+.Service h3{
+    text-align: center;
+    font-size: 20px;
+    padding:  20px;
+}
+
+.ser1{
+    padding: 10px;
+}
+
+.ser1 div{
+
+    align-items: center;
+}
+
+.ser1 img{
+    width: 50PX;
+    
+}
+
+.IMG-NAME{
+    padding-left: 20PX;
+}
+.ser1 p{
+    padding-bottom: 20px;
+}
+
+.ser1 b{
+    font-size: 20PX;
+}
+
+
+.Service a{
+    background-color: #32C69A;
+    padding: 10px 10px;
+    
+}
+.read-1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Department h3{
+    text-align: center;
+    font-size: 23px;
+    padding: 25px 0px;
+}
+
+.Department{
+    margin: 0px 20px;
+}
+
+.Dept{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.Dept figure{
+    width: 48%;
+    padding: 20px 5px;
+}
+
+.figc{
+    text-align: center;
+}
+.fig-img{
+    padding-bottom: 20px;
+}
+
+.Department figure a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+}
+
+    /*----------------------------------------*/
+
+.stuf-news{
+    padding: 20px ;
+}
+.stuff h2{
+    font-size: 24px;
+}
+.stuff .p1{
+    font-size: 12px;
+    padding-bottom: 20PX;
+}
+
+.stuff{
+    padding: 20px;
+}
+.stuff h2{
+    font-size: 25px;
+}
+
+.stf1{
+    display: flex;
+    padding: 10px;
+}
+
+
+.stf1 span {
+    padding-left: 20px;
+    color: aliceblue;
+    padding: 10PX 15PX 10PX 15PX;
+    background-color: #32C69A;
+    margin-right: 20px;
+    font-size: 20px;
+}
+.stf1 P{
+    padding-top: 10PX;
+    background: rgba(185, 180, 180, 0.452);
+}
+/*--------------------------------------------*/
+
+.News{
+    margin: 20PX;
+    
+}
+
+.main-news{
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.IMGE-1 img{
+    width: 80px;
+    height: 80px;
+    padding-right: 20px;
+}
+
+.IMGE-1{
+    display: flex;
+    padding: 20px 10px ;
+}
+/*---------------------------footer section------------------------*/
+footer{
+    background-image: url(../image/background/footer.jpg) ;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.footer-1 ul{
+    /* justify-content: space-between; */
+    display: flex;
+    padding-bottom: 20px;
+}
+.footer-1 ul li{
+    padding-right: 20px;
+}
+
+.footer-1{
+    padding: 20px;
+}
+.footer-1 h3{
+    color: white;
+}
+.footer-1 P{
+    color: wheat;
+}
+
+.footer-1 h3{
+    font-size: 20px;
+    padding-bottom: 20px;
+}
+
+.footer-2{
+    padding: 20px;
+}
+
+.footer-2 h3{
+    font-size: 25PX;
+    color: white;
+    padding: 30px;
+}
+.text{
+    /* display: flex;
+    flex-wrap: wrap; */
+    column-gap: 10px;
+    row-gap: 20px;
+}
+.text-1{
+    /* width: 45%; */
+    /* gap: 10px; */
+    padding: 10px 30px;
+    margin-bottom: 10px;
+}
+
+.footer-2 div{
+    margin: 0 auto;
+    padding-bottom: 20px;
+}
+.footer-2 div input{
+    padding: 30px;
+    text-align: center;
+}
+.footer-2 a{
+    padding: 10px 20px;
+    background-color: #32C69A;
+}
+.opening-hours{
+    padding: 20px 10px;
+        background-color: rgba(0, 0, 0, 0.37);
+
+}
+.opening-hours h3{
+    font-size: 20px;
+    padding: 20px;
+    color: white;
+}
+.time{
+    display: flex;
+    justify-content: space-between;
+    
+}
+.time ul{
+    padding: 20px;
+}
+
+.end{
+    display: flex;
+    background-color:#262020;
+    padding: 20px;
+}
+
+.end ul a{
+    padding-right: 20px;
+    row-gap: 10px;
+    color: white;
+}
+
+.end ul li i a{
+    color: #E5ECF1;
+}
+
+@media (min-width: 768px){
+
+    .content{
+        padding: 80px 100px 10px 100px;
+        height: 400px;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+   
+    }
+
+    .content div{
+        width: 350px;
+    }
+
+    .free-Consultations h2{
+        padding-top: 20px;
+    }
+
+    .free-Consultations figcaption{
+        padding-left: 20px;
+    }
+
+    .free-Consultations a{
+        margin: 20px ;
+    }
+    .free-Consultations p{
+        padding-bottom: 20px;
+    }
+
+    .free-Consultations img{
+        padding-top: 30px;
+    }
+
+    .post {
+        /* padding: 30px 20px 30px 20px; */
+        margin: 40px 20px;
+        
+    }
+
+    .post h2{
+        font-size: 30px;
+        padding: 30px 0px 30px 20px;
+    }
+
+    .post, .footer-text{
+        padding: 10px 200px;
+        border: none;
+    }
+
+    .post, .gap{
+        padding: 10px;
+    }
+    .post .a1{
+        width: 100%; 
+      background-color: #32C69A;
+      padding-top: 10px;
+      color: rgb(31, 123, 204);
+      text-decoration: none;
+    }
+/*--------------------------------------------------------------------*/
+    .appointment-1{
+        width: 90%;
+        margin: 0 auto;
+       
+    }
+
+    .Appointment h2{
+        padding: 0 30px ;
+        font-size: 30px;
+        color: antiquewhite;
+        
+    }
+
+    .Appointment p{
+        color: aliceblue;
+        padding-bottom: 30px;
+    }
+    
+    .Service{
+        padding: 20px;
+    }
+    .Service h3{
+        font-size: 35px;
+    }
+
+    .ser1 div div{
+        display: flex;
+       
+    }
+    .scr1 div div span b{
+        padding-left: 10px;
+    }
+    .ser1 div p{
+        padding: 0px 0px 30px 0px;
+    }
+    
+    /*------------------------------our department------------------------------*/
+   .Department h3{
+    font-size: 30px;
+   }
+
+   .Department figure{
+    padding-bottom: 20px;
+   }
+   .main-news{
+    text-align: left;
+   }
+   .main-news h2{
+    font-size: 30px;
+   }
+
+   /*---------------------------------------------------footer 2---------------------*/
+   .text-1{
+    width: 100%;
+    
+   }
+   .text div input{
+    width: 100%;
+   }
+   
+   /*--------------------*/
+  
+   .opening-hours{
+    padding: 0px 20px;
+   margin: 20px 50px;
+    background-color: rgba(0, 0, 0, 0.37);
+   }
+   .time ul li{
+    padding-bottom: 20px;
+    color: white;
+   }
+
+   .end-1 ul {
+    padding-bottom: 10px;
+    justify-content: space-between;
+   }
+   .end{
+    justify-content: space-between;
+   }
+}
+/*------------------------------------Desktop---------------------*/
+
+@media (min-width : 992px){
+    .top-nav1 ul{
+        display: flex;
+        padding-right: 20px;
+    }
+    
+    .bar-1{
+        display: none;
+    }
+
+    .top-nav1{
+        display: flex;
+    }
+    .top-nav{
+        position: static;
+        padding: 20px 40px;
+    }
+    .top-nav b{
+        font-size: 25px;
+    }
+    .top-nav ul li a{
+        padding-right: 20px;
+    }
+    .button-nav{
+        display: flex;
+        padding: 20px 60px;
+        position: sticky;
+        top: -10px;
+    }
+    .button-nav input{
+        border: none;
+        padding: 10px;
+    }
+    .sub-nav ul{
+        display: flex;
+    }
+    .sub-nav a{
+        padding-right: 20px;
+    }
+    .sub-nav i{
+        display: none;
+    }
+    
+    /*----------------------------*/
+    .content{
+        height: 500px;
+    }
+    .content div{
+        padding-left: 100px;
+        width: 500px;
+    }
+    .content h1{
+        font-size: 50px;
+        padding-bottom: 20px;
+    }
+
+    .content p{
+        padding-bottom: 30px;
+    }
+   
+
+    
+
+    /*----------------------------------*/
+
+    .box1{
+        width: 100%;
+        display: flex;
+        justify-content: space-around;
+    }
+    .box1 a{
+        background-color: #32C69A;
+        padding: 15px;
+    }
+
+    .free-Consultations{
+        width: 300px;
+        height: 300px;
+        padding-right: 20px;
+    }
+
+    .post{
+        margin: 25px;
+        padding-bottom: 30PX;
+    }
+    .post .a1{
+        padding-top: 20PX;
+    }
+    .footer-text{
+        padding: 0%;
+        height: 30px;
+    }
+
+    .faciity{
+        padding-bottom: 30px;
+    }
+   /*-----------------------------------*/
+    .appointment-1{
+        display: flex;
+       
+    }
+    .appointment-1 a{
+        padding: 15px;
+       
+    }
+    .appointment-1 div{
+        padding-right: 20px;
+    }
+   
+  
+    /*-------------------------------------*/
+   
+    .ser1 {
+        display: flex;
+        flex-wrap: wrap;
+       gap: 20px;
+       
+       }
+       .ser1 div{
+        width: 30%;
+       }
+    
+    
+       /*--------------------------*/
+    
+       
+    
+       .Dept{
+        display: flex;
+        flex-wrap: nowrap;
+        margin: 30px;
+       }
+
+       .stuf-news{
+        display: flex;
+       }
+
+       .IMGE-1{
+        padding: 10px 10px;
+       }
+
+       .foot-1{
+        display: flex   ;
+        justify-content: space-between;
+        margin: 20px;
+       }
+
+       .footer-1{
+        width: 30%;
+        padding-top: 40px;
+       }
+       /*-----------------------------------*/
+
+       .footer-2{
+        width: 30%;
+       }
+
+       .text .text-1{
+        width: 49%;
+       }
+
+       
+       
+       .opening-hours{
+        margin: 40px 0;
+       }
+
+       .time{
+        margin: 0%;
+       }
+       /*-----------------------------End----------------------------*/
+       .end-1{
+        display: flex;
+       }
+    }
+   
+
+  
+    
+    

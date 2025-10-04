@@ -1,0 +1,23 @@
+.div1{
+    width: 50%;
+    background-color: black;
+    clip-path: polygon(75% 0%, 91% 100%, 75% 100%, 0% 100%, 0 49%, 0% 0%);
+    height: 800px;
+}
+.one{
+    /* clip-path: polygon(0 100%, 88% 87%, 100% 0, 100% 80%, 80% 100%, 20% 100%, 0% 80%, 0% 20%);
+ */
+ clip-path: polygon(50% 0%, 83% 12%, 100% 43%, 94% 78%, 68% 100%, 32% 100%, 6% 78%, 0% 43%, 17% 12%);
+    background-color: cadetblue;
+    width: 200px;
+    height: 200px;
+    text-align: center;
+    margin: 0 auto;
+    border: 2px solid wheat;
+    outline: 2px solid white;
+outline-offset: 20px;
+outline-width :4px; 
+outline-offset: 10px;
+object-position: calc(10px);
+
+}

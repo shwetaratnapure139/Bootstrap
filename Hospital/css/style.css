@@ -1,0 +1,736 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html,body{
+    width: 100%;
+    overflow-x: hidden;
+}
+.call-header{
+    display: none;
+}
+.nav-list-one{
+    list-style-type: none;
+    text-decoration: none;
+    color: black;
+    font-size: 30px;
+    text-transform: uppercase;
+    font-weight: 800;
+
+}
+.plus{
+    font-size: 40px;
+    color:#32c69a;
+    
+
+}
+.parent{
+    width: 100%;
+    display: flex;
+   align-items: center;
+   gap: 40px;
+   justify-content: space-around;
+   align-items: center;
+   background-color: #fff;
+   position: fixed;
+   top: 0;
+
+
+}
+.menu{
+    align-self: flex-start;
+   
+}
+.background-main{
+    background-image: url("../Image/Background/index_hero.jpg");
+    background-size: cover;
+    background-position: center center ;
+    background-repeat: no-repeat;
+   height: 800px;
+   width: 100%;
+  
+}
+.main-header{
+    padding-top: 150px;
+    color: white;
+    text-wrap:balance;
+    text-align: center;
+    font-size: 40px;
+    font-weight: 400;
+    margin-bottom:20px ;
+}
+.para-main{
+    color: white;
+    text-wrap: balance;
+    font-size: 20px;
+    font-weight: 400;
+    /* width: 50%; */
+   
+}
+
+.button1{
+    background-color: #32c69a;
+    color: white;
+    text-decoration: none;
+    border: none;
+    width: 50%;
+    height: 50px;
+    margin: 0 auto;
+  font-weight: 600;
+}
+.button1:hover {
+    background-color: white;
+    color: black;
+    box-shadow: 10px 10px 20px 10px #c8d2cf;
+   
+    
+}
+/* ********************************************* */
+.info{
+    margin-top: 20px;
+}
+.section1-div{
+    background-color:#EEF7FF;
+    height: 250px;
+ 
+}
+.head-one{
+    text-align: center;
+    padding-top: 30px;
+    
+}
+.para-one{
+    text-align: center;
+    text-wrap: balance;
+    
+}
+.button2{
+    background-color: #32c69a;
+    color: white;
+    text-decoration: none;
+    border: none;
+    width: 50%;
+    height: 50px;
+    margin: 0 auto;
+    text-align: center;
+}
+.button2-parent{
+    text-align: center;
+    width: 80%;
+    margin: 0 auto;
+    padding-top: 30px;
+}
+/*  ********************/
+.section-two{
+    height: 500px;
+}
+
+
+.section2-div{
+   background-color:#E5ECF1;
+   margin-top: 40px;
+  
+   
+}
+.head-two{
+    margin-top: 20px;
+    text-align: center;
+}
+.para-two{
+    text-align: center;
+    text-wrap: balance;
+}
+.button3{
+    background-color: #32c69a;
+    color: white;
+    text-decoration: none;
+    border: none;
+    width: 50%;
+    height: 50px;
+    margin: 0 auto;
+    text-align: center;
+}
+.button3-parent{
+    text-align: center;
+    width: 80%;
+    margin: 0 auto;
+     padding: 20px 0;  
+}
+/* *********************************************** */
+.section3{
+    background-color: #e6f0f1;
+    width: 80%;
+    margin: 0 auto;
+    height: 400px;
+}
+
+
+
+.button5{
+     font-weight: 400;
+    background-color: #32c69a;
+    color: white;
+    text-decoration: none;
+    border: none;
+    width: 80%;
+    height: 50px;
+    /* margin: 0 auto; */
+    margin-top: 20px;
+    text-align: center;
+   
+}
+.button5:hover{
+    box-shadow: 10px 10px 10px 10px #aaccd0;
+    background-color: white;
+    color: black;
+}
+.button5-parent{
+    margin-top: 40px;
+}
+/* ***************************************************** */
+.appointment{
+    background-image: url("../Image/Background/cta_1.jpg");
+    background-size: cover;
+    background-position: center;
+    margin-top: 40px;
+    height: 400px;
+}
+.section-4-head{
+    color: white;
+    text-wrap: balance;
+    text-align: center;
+    padding: 40px 0;
+   
+}
+.section-4-para{
+    color: white;
+    text-align: center;
+    text-wrap: balance;
+    font-size: 20px;
+    width: 80%;
+    margin: 0 auto;
+}
+.section4-button-parent{
+    text-align: center;
+    margin-top: 20px;
+}
+.section-4-button{
+    background-color: #32c69a;
+    color: white;
+    text-decoration: none;
+    border: none;
+    width: 40%;
+    height: 40px;
+    margin: 0 auto;
+  font-weight: 600;
+
+}
+.section-4-button:hover {
+    background-color: white;
+    color: black;
+    box-shadow: 10px 10px 5px 0.2px #dfe4e3;
+    
+}
+/* ************************* */
+.combine-section{
+    background-color: #F4F8FB;
+   
+}
+/* ******* */
+.sec5-h2{
+    padding-top: 40px;
+    text-align: center;
+    font-size: 30px;
+}
+.sec5-p{
+    text-align: center;
+}
+/* ********* */
+.section-six{
+    padding-top: 40px;
+  text-align: center;
+}
+
+.Cardiology-head{
+    font-size: 20px;
+    text-align: center;
+
+}
+.sec6-para{
+    text-wrap: balance;
+    text-align: center;
+    width: 80%;
+    margin: 0 auto;
+}
+/* ********************************************** */
+.section-seven{
+    padding-top: 40px;
+  text-align: center;
+}
+
+.Gastroenterology{
+    text-align: center;
+    font-size: 20px;
+
+
+}
+.sec7-para{
+    text-wrap: balance;
+    text-align: center;
+    width: 80%;
+    margin: 0 auto;
+   
+}
+/* *********************************8 */
+.section-eight{
+    padding-top: 40px;
+  text-align: center;
+}
+
+.medical_lab{
+    text-align: center;
+    font-size: 20px;
+
+
+}
+.sec8-para{
+    text-wrap: balance;
+    text-align: center;
+    width: 80%;
+    margin: 0 auto;
+}
+/* ****************************************** */
+.section-nine{
+    padding-top: 40px;
+  text-align: center;
+}
+
+.Surgery{
+    text-align: center;
+    font-size: 20px;
+
+
+}
+.sec9-para{
+    text-wrap: balance;
+    text-align: center;
+    width: 80%;
+    margin: 0 auto;
+}
+/* ************************************ */
+.section-ten{
+    padding-top: 40px;
+  text-align: center;
+}
+
+.neurology{
+    text-align: center;
+    font-size: 20px;
+
+
+}
+.sec9-para{
+    text-wrap: balance;
+    text-align: center;
+    width: 80%;
+    margin: 0 auto;
+}
+.button6{
+    background-color: #32c69a;
+    color: white;
+    text-decoration: none;
+    border: none;
+    width: 50%;
+    height: 50px;
+    margin: 0 auto;
+    text-align: center;
+    font-weight: 500;
+}
+.button6-parent{
+    text-align: center;
+    width: 80%;
+    margin: 0 auto;
+    padding-top: 30px;
+}
+.button6:hover{
+    background-color: white;
+    color: black;
+    box-shadow: 10px 10px 15px 5px #94cdd3;
+}
+/* **************************** */
+.section-eleven{
+    background-color:#EEF7FF;
+    /* height: 250px; */
+    margin-top: 80px;
+   
+}
+.sec11-head1{
+    text-align: center;
+    margin-top: 40px;
+}
+.sec11-para1{
+    text-align: center;
+}
+.dep3-child{
+    width: 80%;
+    height: 300px;
+    margin: 0 auto;
+}
+.dep3-parent{
+    text-align: center;
+    margin-top: 20px;
+}
+.ortho{
+    text-align: center;
+}
+.ortho-read{
+    font-size: 10px;
+}
+.line1{
+  /* color: #32c69a;
+  border: 2px outset #32c69a;
+  width: 80px; */
+  width: 80%; 
+  height: 10px;
+  text-align: center;
+  display:inline-block;
+  background-color: #08f1ab;
+}
+
+/* ********************************************************* */
+.dep1-parent{
+    text-align: center;
+    margin-top: 20px;
+}
+.dep1-child{
+    width: 80%;
+    height: 300px;
+    margin: 0 auto;
+}
+.neo{
+    text-align: center; 
+}
+.neo-read{
+    font-size: 10px; 
+}
+.line2{
+    /* color: #32c69a;
+    border: 2px outset #32c69a;
+    width: 80px;  */
+    width: 80%; 
+    height: 10px;
+    text-align: center;
+    display:inline-block;
+    background-color: #08f1ab;
+}
+/* ********************************************** */
+.dep2-parent{
+    text-align: center;
+    margin-top: 20px;
+}
+.dep2-child{
+    width: 80%;
+    height: 300px;
+    margin: 0 auto;
+}
+.lab{
+    text-align: center; 
+}
+.lab-read{
+    font-size: 10px; 
+}
+.line3{
+    /* color: #32c69a;
+    border: 2px outset #32c69a;
+    width: 80px;  */
+    width: 80%; 
+    height: 10px;
+    text-align: center;
+    display:inline-block;
+    background-color: #08f1ab;
+}
+/* *************************************** */
+.dep4-parent{
+    text-align: center;
+    margin-top: 20px;
+}
+.dep4-child{
+    width: 80%;
+    height: 300px;
+    margin: 0 auto;
+}
+.dentist{
+    text-align: center; 
+}
+.dentist-read{
+    font-size: 10px; 
+}
+.line4{
+    /* color: #32c69a; */
+    /* border: 2px outset #32c69a; */
+    width: 80%; 
+    height: 10px;
+    text-align: center;
+    display:inline-block;
+    background-color: #08f1ab;
+}
+/* *******************section11 end****************************** */
+.section-12{
+    background-color: #d0dee0;
+    margin-top: 40px;
+  
+}
+
+.faq{
+    text-align:center ;
+    padding-top: 40px;
+}
+.sec12-h6{
+    font-size: 15px;
+    text-align: center;
+}
+
+.plus-a{
+    background-color:#08f1ab;
+    height: 50px;
+    width: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.plus-a a{
+    text-decoration: none;
+    border: none;
+    color: white;
+    font-size: 30px;
+    font-weight: 400;
+    align-content: center;
+}
+.fig-caption1{
+ text-align: center;
+ background-color: white;
+ height:50px ;
+ width: 110%;
+ font-weight: 400;
+
+}
+/* ************************* */
+.plus-b{
+    background-color:#08f1ab;
+    height: 50px;
+    width: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.plus-b{
+    background-color:#08f1ab;
+    height: 50px;
+    width: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.anchor1{
+    text-decoration: none;
+    border: none;
+    color: white;
+    font-size: 30px;
+    font-weight: 400;
+    align-content: center; 
+}
+.fig-caption2{
+    text-align: center;
+    background-color: white;
+    height:50px ;
+    width: 110%;
+    font-weight: 400;
+
+}
+/* ************ */
+.plus-c{
+    background-color:#08f1ab;
+    height: 50px;
+    width: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.plus-c a{
+    text-decoration: none;
+    border: none;
+    color: white;
+    font-size: 30px;
+    font-weight: 400;
+    align-content: center;
+}
+.fig-caption3{
+ text-align: center;
+ background-color: white;
+ height:50px ;
+ width: 110%;
+ font-weight: 400;
+
+}
+/* *************************** */
+.background-three{
+    background-image:url("../Image/Background/footer.jpg");
+    background-position: top center;
+    /* height:800px; */
+    background-size: cover;
+    background-repeat: no-repeat;
+   
+}
+
+.anchor-footer{
+ text-decoration: none;
+ color: white;
+ font-weight: 800;
+ font-size: 40px;
+ text-align: center;
+
+
+}
+.anchor-footer:visited{
+    color: white;
+}
+.form-parent{
+background-color: black;
+opacity: 0.5;
+height: 400px;
+}
+
+.parent-footer{
+ text-align: center;
+padding-top: 20px;
+}
+.plus-foot{
+    color: #08f1ab;
+    font-size: 40px;
+}
+.foot-para1{
+    color: white;
+    text-align: center;
+    margin: 0 auto;
+    padding-top: 20px;
+    text-wrap: balance;
+}
+.foot-icons{
+    text-align: center;
+    margin-top: 20px;
+}
+.foot-copy{
+    color: white;
+}
+.name-footer{
+    height: 50px;
+}
+.footer-button{
+    margin: 20px 0;
+}
+.foot-button1{
+    border: none;
+    text-decoration: none;
+    background-color: #32c69a;
+    color: white;
+    font-weight: bolder;
+}
+.opening-footer{
+    color: white;
+   background-color: black;
+   width: 100%;
+   margin: 0 auto;
+   font-weight: bold;
+}
+.main-li {
+    display: flex;
+    gap: 40px;
+}
+.parent-li{
+   display: flex;
+   gap: 130px;
+}
+.parent-li2{
+    display: flex;
+   gap: 110px; 
+}
+.parent-li3{
+    display: flex;
+    gap: 120px;
+}
+.footer-last{
+    opacity: 0.5;
+}
+@media(min-width:576px){
+.main-header{
+width: 50%;
+padding-top: 200px;
+text-align: center;
+}
+.para-main{
+    width: 90%;
+}
+.faq-main{
+width: 130%;
+margin: 0 auto;
+
+}
+.faq-main2{
+    width: 130%;
+    margin: 0 auto;   
+}
+.faq-main3{
+    width: 130%;
+    margin: 0 auto;   
+}
+}
+@media(min-width:768px){
+    .button2-parent{
+        text-align: center;
+    }
+.button1{
+    width: 30%;
+    margin: 0 auto;
+    
+}
+.dep3-child{
+    width: 50%;
+}
+.dep1-child{
+    width: 50%; 
+}
+.dep4-child{
+    width: 50%; 
+}
+.dep2-child{
+    width: 50%;  
+}
+.faq-main{
+    width: 50%;
+   
+}
+.faq-main2{
+    width: 50%;
+}
+.faq-main3{
+    width: 50%;
+}
+}
+/* **************************************************************** */
+@media(min-width:992px){
+.menu{
+    display: none;
+}
+.phone-header{
+    width: 20px;
+}
+.call-header{
+    display: flex;
+}
+
+
+
+}
